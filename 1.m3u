@@ -1566,3 +1566,52 @@ https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sd
 
 #EXTINF:-1 tvg-id="StLuciePublicSchools.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/wnB0fWG.png" group-title="Education",St Lucie Public Schools
 https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8
+
+
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
+
+# ==============================================================================
+# باقة قنوات KTV الأصلية (KTV Official Bouquet) (14 قناة حقيقية مؤكدة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="KtvAflam.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Aflam HD - أفلام
+https://blc2cr.linkip.org/live/90061_.m3u8?play=;;https://blc2cr.linkip.org/live/90061_.m3u8
+
+#EXTINF:-1 tvg-id="KtvComedy.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Comedy HD - كوميديا
+https://blc2cr.linkip.org/live/90062_.m3u8?play=;;https://blc2cr.linkip.org/live/90062_.m3u8
+
+#EXTINF:-1 tvg-id="KtvCinema.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Cinema HD - سينما
+https://blc2cr.linkip.org/live/90063_.m3u8?play=;;https://blc2cr.linkip.org/live/90063_.m3u8
+
+#EXTINF:-1 tvg-id="KtvSom3a.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Som3a HD - سمعة
+https://blc2cr.linkip.org/live/90064_.m3u8?play=;;https://blc2cr.linkip.org/live/90064_.m3u8
+
+#EXTINF:-1 tvg-id="KtvClassic.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Classic HD - كلاسيك
+https://blc2cr.linkip.org/live/90065_.m3u8?play=;;https://blc2cr.linkip.org/live/90065_.m3u8
+
+#EXTINF:-1 tvg-id="KtvMasr7yat.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Masr7yat HD - مسرحيات
+https://blc2cr.linkip.org/live/90066_.m3u8?play=;;https://blc2cr.linkip.org/live/90066_.m3u8
+
+#EXTINF:-1 tvg-id="KtvMasr7Masr.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Masr7 Masr HD - مسرح مصر
+https://blc2cr.linkip.org/live/90067_.m3u8?play=;;https://blc2cr.linkip.org/live/90067_.m3u8
+
+#EXTINF:-1 tvg-id="KtvKids1.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Kids 1 HD - أطفال 1
+https://blc2cr.linkip.org/live/90068_.m3u8?play=;;https://blc2cr.linkip.org/live/90068_.m3u8
+
+#EXTINF:-1 tvg-id="KtvKids2.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Kids 2 HD - أطفال 2
+https://blc2cr.linkip.org/live/90069_.m3u8?play=;;https://blc2cr.linkip.org/live/90069_.m3u8
+
+#EXTINF:-1 tvg-id="KtvDocumentary.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Documentary HD - وثائقية
+https://blc2cr.linkip.org/live/90070_.m3u8?play=;;https://blc2cr.linkip.org/live/90070_.m3u8
+
+#EXTINF:-1 tvg-id="KtvHindi.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Hindi 1 HD - هندي 1
+https://blc2cr.linkip.org/live/90071_.m3u8?play=;;https://blc2cr.linkip.org/live/90071_.m3u8
+
+#EXTINF:-1 tvg-id="KtvHindi2.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Hindi 2 HD - هندي 2
+https://blc2cr.linkip.org/live/90072_.m3u8?play=;;https://blc2cr.linkip.org/live/90072_.m3u8
+
+#EXTINF:-1 tvg-id="KtvSuperHero.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Super Hero HD - سوبر هيرو
+https://blc2cr.linkip.org/live/90073_.m3u8?play=;;https://blc2cr.linkip.org/live/90073_.m3u8
+
+#EXTINF:-1 tvg-id="KtvThriller.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Thriller HD - إثارة
+https://blc2cr.linkip.org/live/90074_.m3u8?play=;;https://blc2cr.linkip.org/live/90074_.m3u8
