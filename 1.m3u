@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 1
+http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sports_news/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 1 
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://cp11.adabmedia.com/hls2/bein1.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 1 
