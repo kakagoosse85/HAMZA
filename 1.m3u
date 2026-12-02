@@ -1571,34 +1571,17 @@ https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.
 
 #EXTINF:-1 tvg-id="AlwanSport1.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports",Alwan Sport 1 - ألوان الرياضية 1
 https://183.giatvcdn.com/giatv/giatv-yusfstorea2/yusfstorea2/chunks.m3u8
-#EXTINF:-1 tvg-id="AlwanSport1.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports",Alwan Sport 1 - ألوان الرياضية 1
-https://vavoo.to/live2/play3/1110589244.m3u8
-#EXTINF:-1 tvg-id="AlwanSport1.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports",Alwan Sport 1 - ألوان الرياضية 1
-https://vavoo.to/live2/play3/782887821.m3u8
-
-#EXTINF:-1 tvg-id="AlwanSport2.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_2.png" group-title="Alwan Sports",Alwan Sport 2 - ألوان الرياضية 2
-https://blcco.linkip.org/live/3460_.m3u8
-#EXTINF:-1 tvg-id="AlwanSport2.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_2.png" group-title="Alwan Sports",Alwan Sport 2 - ألوان الرياضية 2
-https://vavoo.to/live2/play3/1045633767.m3u8
 #EXTINF:-1 tvg-id="AlwanSport2.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_2.png" group-title="Alwan Sports",Alwan Sport 2 - ألوان الرياضية 2
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
-
-#EXTINF:-1 tvg-id="AlwanSport3.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_3.png" group-title="Alwan Sports",Alwan Sport 3 - ألوان الرياضية 3
-https://vavoo.to/live2/play3/2740779921.m3u8
 #EXTINF:-1 tvg-id="AlwanSport3.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_3.png" group-title="Alwan Sports",Alwan Sport 3 - ألوان الرياضية 3
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
-
 #EXTINF:-1 tvg-id="AlwanSport4.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_4.png" group-title="Alwan Sports",Alwan Sport 4 - ألوان الرياضية 4
-https://alwanlive.stream/?channel=4;;dramalive://live_tv_beinsport4?server=0;;dramalive://live_tv_beinsport4?server=1;;dramalive://live_tv_beinsport4?server=2;;dramalive://live_tv_beinsport4?server=3;;dramalive://live_tv_beinsport4?server=4;;dramalive://live_tv_beinsport4?server=5;;http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
-
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
 #EXTINF:-1 tvg-id="AlwanSport5.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_5.png" group-title="Alwan Sports",Alwan Sport 5 - ألوان الرياضية 5
-https://alwanlive.stream/?channel=5;;dramalive://live_tv_beinsport5?server=0;;dramalive://live_tv_beinsport5?server=1;;dramalive://live_tv_beinsport5?server=2;;dramalive://live_tv_beinsport5?server=3;;dramalive://live_tv_beinsport5?server=4;;dramalive://live_tv_beinsport5?server=5;;http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
-
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
 #EXTINF:-1 tvg-id="AlwanSport6.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_6.png" group-title="Alwan Sports",Alwan Sport 6 - ألوان الرياضية 6
-https://alwanlive.stream/?channel=6;;dramalive://live_tv_beinsport6?server=0;;dramalive://live_tv_beinsport6?server=1;;dramalive://live_tv_beinsport6?server=2;;dramalive://live_tv_beinsport6?server=3;;dramalive://live_tv_beinsport6?server=4;;dramalive://live_tv_beinsport6?server=5;;http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
-
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
 #EXTINF:-1 tvg-id="AlwanSport7.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_7.png" group-title="Alwan Sports",Alwan Sport 7 - ألوان الرياضية 7
-https://alwanlive.stream/?channel=7;;dramalive://live_tv_beinsport7?server=0;;dramalive://live_tv_beinsport7?server=1;;dramalive://live_tv_beinsport7?server=2;;dramalive://live_tv_beinsport7?server=3;;dramalive://live_tv_beinsport7?server=4;;dramalive://live_tv_beinsport7?server=5;;http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
 
 
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
