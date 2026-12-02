@@ -2,12 +2,12 @@
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT NEWS
 http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sports_news/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 1
-http://27.124.71.27/beIN_Sports_1/index.m3u8
+https://sham-proxy.stvlp.workers.dev/?url=http://27.124.71.27/beIN_Sports_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 1
-http://s.only4.tv/5588/index.m3u8
+https://sham-proxy.stvlp.workers.dev/?url=http://s.only4.tv/5588/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 1 
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://cp11.adabmedia.com/hls2/bein1.m3u8
+https://cp11.adabmedia.com/hls2/bein1.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 1 
 https://ayassport.776740.ir.cdn.ir/hls2/sport.m3u8
 
