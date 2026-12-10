@@ -1,16 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",BEIN SPORT NEWS
-http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sports_news/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 1 FHD
-https://krikartv4k.shaqlawatvworkersdev.workers.dev/b1s/index.m3u8
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://krikartv4k.shaqlawatvworkersdev.workers.dev/b1s/index.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 2 FHD
-https://krikartv4k.shaqlawatvworkersdev.workers.dev/b2s/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 3
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/q9KwvRKs5P4xAaWxbkvH1qi6rxiWtBDTXgs0T_i_YCish9HT2Vh1VABj1UL-HH1mScuZPaKrfIUUytjXdKXp1FvQIHOsqXCOwQ3RBcnPjJ2Qk0z4t_mAN6JVMT_F3tzg35-5S9Nj4AlcU3Vh3o3TYSFX7HECbnCaGXd9xOKjIOiQvs6owTea5_ewpP2SHkXXR1rsVUV5eVF89MkhlzEaKOgCyH5MbTw6RgfRKKtiU-NGZN0qX7hF4dSqSKw0GbRK/hls/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 6
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/tMehA9o9f_f9rnvdIHERHqk13Xc252ACFPc4KIzB8RWfRMXL2DLTbo8A-bZe8Hzq9JpftZTopxjKjjQ_TlkXTIDm0WT5wqPzKPn5JyMQABvulhRiOiK9gPu1TPkvjX1UBEJIHtwxd2521uA7tqPvekgevJpYDUM9Jeg4_TEqepPjADoaf8NubtKMHXSbUOBqcSH-Dws3hsnvQsiP5E3aZHIjS5ISVbcNYPz-N2a1lyW-k7psT5h04DUmM7AkpjmZ/hls/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 7
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vYaTQ4OHxtR8IRiWpchB3FkRe-nB4cguxof6dA9vptr6TCJ2R5jXtd82qkho0cBuJrh2FDP8s8jC2kgSAK2I-wz-fzRSR9kI36e4S05uc_Q95XkfNbKNnmgFFz97D7h0-Inl_eC53K70Puv80QvK8OUGNYIGXT13WfwjVEGxp72IprK43YfrUjyHH9QjOF0bd-JT9NOKT4VhO81X0ZkRxGRhJWjfNiUYvcSuEzAyN0bNcRGd78cIKiF8-8lOsvIJ/hls/index.m3u8
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://krikartv4k.shaqlawatvworkersdev.workers.dev/b2s/index.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 3 FHD
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://krikartv4k.shaqlawatvworkersdev.workers.dev/b3s/index.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 4 FHD
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://krikartv4k.shaqlawatvworkersdev.workers.dev/b4s/index.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 5 FHD
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://krikartv4k.shaqlawatvworkersdev.workers.dev/b5s/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 1 
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://cp11.adabmedia.com/hls2/bein1.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT",|8K| | BEIN SPORT 1 
