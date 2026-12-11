@@ -39,6 +39,9 @@ https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_7.png" group-title="Alwan Sports",Alwan Sport 7 - ألوان الرياضية 7
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 1 
+http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_1_hd/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 1 (multi)
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.stvlp.workers.dev/SUPERTV_1.m3u8
 #EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 2 (multi)
