@@ -151,7 +151,28 @@ https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein5-720
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT 720p",Bein Sports 6 720p
 https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein6-720p.m3u8
 
-
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN Boomerang
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/082/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN DRAMA
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/072/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN Fatafeat
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/073/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN Gourmet
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/074/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN JeemTV
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/075/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN Movies 2 (HD)
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/077/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN Movies 3 (HD)
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/078/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN Movies 4 (HD)
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/079/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN Movies1 (HD)
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/076/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN series 1 (HD)
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/080/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN series 2 (HD)
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/081/index.m3u8
 
 
 #EXTINF:-1 tvg-id="",tvg-name="📡Majestic Action",tvg-logo="https://img.otf-tv.com/img/balance_168857.jpg",group-title="ماجستيك",📡Majestic Action
@@ -305,9 +326,11 @@ https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://blc2cr.linkip.org/
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://blc2cr.linkip.org/live/90073_.m3u8?play=
 #EXTINF:-1 tvg-id="",tvg-name="Ktv Thriller",tvg-logo="https://img.otf-tv.com/img/balance_210040.jpg",group-title="Ktv",📡Ktv Thriller
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://blc2cr.linkip.org/live/90074_.m3u8?play=
-#EXTINF:-1 tvg-id="",tvg-name="AL ALAM 🇮🇷",tvg-logo="https://bit.ly/3Nv4rim",group-title="الاخبار",📡AL ALAM 🇮🇷
+
+
+#EXTINF:-1 tvg-logo="https://bit.ly/3Nv4rim" group-title="الاخبار",AL ALAM 🇮🇷
 https://live2.alalam.ir/live/Alalam/index.m3u8
-#EXTINF:-1 tvg-id="",tvg-name="Al Arabiya Business HD 🇸🇦",tvg-logo="https://vid.alarabiya.net/images/2023/10/27/62f548e2-46ca-470b-93a9-c9f80deefef9/62f548e2-46ca-470b-93a9-c9f80deefef9.jpg",group-title="الاخبار",📡Al Arabiya Business HD 🇸🇦
+#EXTINF:-1 tvg-logo="https://vid.alarabiya.net/images/2023/10/27/62f548e2-46ca-470b-93a9-c9f80deefef9/62f548e2-46ca-470b-93a9-c9f80deefef9.jpg" group-title="الاخبار",Al Arabiya Business HD 🇸🇦
 https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="",tvg-name="AL arabiya HD 🇸🇦",tvg-logo="https://pbs.twimg.com/profile_images/1791074043921149953/gEVaGkBY_400x400.jpg",group-title="الاخبار",📡AL arabiya HD 🇸🇦
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
@@ -1393,31 +1416,7 @@ https://partwota.cdn.mgmlcdn.com/omengrdoorg/omengrdo.stream_aac/chunklist.m3u8
 
 
 
-#EXTINF:-1 tvg-id="",tvg-name="beIN Boomerang",group-title="Ben Entertainment",beIN Boomerang
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/082/index.m3u8
-#EXTINF:-1 tvg-id="",tvg-name="beIN DRAMA",group-title="Ben Entertainment",beIN DRAMA
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/072/index.m3u8
-#EXTINF:-1 tvg-id="",tvg-name="beIN Fatafeat",group-title="Ben Entertainment",beIN Fatafeat
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/073/index.m3u8
-#EXTINF:-1 tvg-id="",tvg-name="beIN Gourmet",group-title="Ben Entertainment",beIN Gourmet
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/074/index.m3u8
-#EXTINF:-1 tvg-id="",tvg-name="beIN Gourmet",group-title="Ben Entertainment",beIN Gourmet
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_KGtmbLPb59rqvYUKVLU6fCr-X5GtcQE6UBToHZEmNyHJp9qVw7nR_Gv_ohEDrDcWxf9LWZu9RZJV9nuLaHcT_awoSPf0xZ0CNhsZ5UrhJvHomKSZ4g1emlWj3uUuU09jJ-Qi6UHhY7PYB4q7pkHx1VoLSIaby3uFW1hysO5Byp2mrvK_aXTzWH8S0U0vx-WvaN-a3I8kKsYq6SwSSjw3qJXwrfpfpIXVoarEWYNa9nnv6baqTq2WeGgeh5RwnBX/hls/index.m3u8
 
-#EXTINF:-1 tvg-id="",tvg-name="beIN JeemTV",group-title="Ben Entertainment",beIN JeemTV
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/075/index.m3u8
-#EXTINF:-1 tvg-id="",tvg-name="beIN Movies 2 (HD)",group-title="Ben Entertainment",beIN Movies 2 (HD)
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/077/index.m3u8
-#EXTINF:-1 tvg-id="",tvg-name="beIN Movies 3 (HD)",group-title="Ben Entertainment",beIN Movies 3 (HD)
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/078/index.m3u8
-#EXTINF:-1 tvg-id="",tvg-name="beIN Movies 4 (HD)",group-title="Ben Entertainment",beIN Movies 4 (HD)
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/079/index.m3u8
-#EXTINF:-1 tvg-id="",tvg-name="beIN Movies1 (HD)",group-title="Ben Entertainment",beIN Movies1 (HD)
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/076/index.m3u8
-#EXTINF:-1 tvg-id="",tvg-name="beIN series 1 (HD)",group-title="Ben Entertainment",beIN series 1 (HD)
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/080/index.m3u8
-#EXTINF:-1 tvg-id="",tvg-name="beIN series 2 (HD)",group-title="Ben Entertainment",beIN series 2 (HD)
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/081/index.m3u8
 #EXTINF:-1 tvg-id="YemenTodayTV.ye",tvg-name="📡 اليمن",tvg-logo="https://yementv.tv/wp-content/uploads/2019/11/logo-Yemen-01-copy.png",group-title="اليمن",📡 اليمن
 https://live.yementv.tv/memfs/c8fe49a3-b1ca-4d14-9d78-498e8bad4f76_fast_output_0.m3u8
 #EXTINF:-1 tvg-id="YemenTodayTV.ye",tvg-name="📡 حضرموت",tvg-logo="https://www.hadhramaut.tv/img/1605966334logo.png",group-title="اليمن",📡 حضرموت
