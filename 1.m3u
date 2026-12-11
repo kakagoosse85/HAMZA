@@ -44,7 +44,13 @@ https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 9 FHD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
-
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",beIN Sports English 1
+http://27.124.71.27/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",beIN Sports English 2
+http://27.124.71.27/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",beIN Sports English 3
+http://27.124.71.27/beIN_Sports_3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT HD",Bein Sports 1 HD 1
 https://aln-plasma4k-extraali4k.b-cdn.net/order/aln1_1080.m3u8
