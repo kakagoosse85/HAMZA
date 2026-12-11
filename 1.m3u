@@ -39,6 +39,17 @@ https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_7.png" group-title="Alwan Sports",Alwan Sport 7 - ألوان الرياضية 7
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="AL-FAJER",AL-FAJER 1 HD
+https://krikartv4k.shaqlawatvworkersdev.workers.dev/fa1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="AL-FAJER",AL-FAJER 2 HD
+https://krikartv4k.shaqlawatvworkersdev.workers.dev/fa2/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="AL-FAJER",AL-FAJER 3 HD
+https://krikartv4k.shaqlawatvworkersdev.workers.dev/fa3/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="AL-FAJER",AL-FAJER 4 HD
+https://krikartv4k.shaqlawatvworkersdev.workers.dev/fa4/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="AL-FAJER",AL-FAJER 5 HD
+https://krikartv4k.shaqlawatvworkersdev.workers.dev/fa5/index.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 1 
 http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_1_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 2 
