@@ -786,11 +786,11 @@ http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 https://live.creacast.com/cna/stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/almagharibiatv.jpg" group-title="DZ",النهار الجزائرية
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://185.9.2.18/chid_927/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="DZ",البلاد الجزائرية
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/almagharibiatv.jpg" group-title="DZ",البلاد الجزائرية
 http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_bilad/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="DZ",الهداف الجزائرية
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/almagharibiatv.jpg" group-title="DZ",الهداف الجزائرية
 http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_heddaf/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="DZ",الحياة الجزائرية
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/almagharibiatv.jpg" group-title="DZ",الحياة الجزائرية
 http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_hayat_algerie/index.m3u8
 
 
