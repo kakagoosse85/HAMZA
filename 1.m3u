@@ -41,6 +41,12 @@ https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net
 
 #EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 1 
 http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_1_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 2 
+http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_2_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 3 
+http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_3_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 4 
+http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_4_hd/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 1 (multi)
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.stvlp.workers.dev/SUPERTV_1.m3u8
