@@ -57,17 +57,17 @@ https://krikartv4k.shaqlawatvworkersdev.workers.dev/fa4/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="AL-FAJER",AL-FAJER 5 HD
 https://krikartv4k.shaqlawatvworkersdev.workers.dev/fa5/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 1 
+#EXTINF:-1 tvg-logo="http://163.172.73.81/mylogo20191019/beinhd/solo.png" group-title=" SOLO SPORT",SOLO SPORT 1 
 http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_1_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 2 
+#EXTINF:-1 tvg-logo="http://163.172.73.81/mylogo20191019/beinhd/solo.png" group-title=" SOLO SPORT",SOLO SPORT 2 
 http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_2_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 3 
+#EXTINF:-1 tvg-logo="http://163.172.73.81/mylogo20191019/beinhd/solo.png" group-title=" SOLO SPORT",SOLO SPORT 3 
 http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_3_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 4 
+#EXTINF:-1 tvg-logo="http://163.172.73.81/mylogo20191019/beinhd/solo.png" group-title=" SOLO SPORT",SOLO SPORT 4 
 http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_4_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 5 
+#EXTINF:-1 tvg-logo="http://163.172.73.81/mylogo20191019/beinhd/solo.png" group-title=" SOLO SPORT",SOLO SPORT 5 
 http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_5_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title=" SOLO SPORT",SOLO SPORT 6 
+#EXTINF:-1 tvg-logo="http://163.172.73.81/mylogo20191019/beinhd/solo.png" group-title=" SOLO SPORT",SOLO SPORT 6 
 http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_6_hd/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 1 (multi)
