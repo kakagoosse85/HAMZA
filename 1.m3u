@@ -119,24 +119,25 @@ https://sham-proxy.stvlp.workers.dev/?url=https://data-hosting.app-sham-tv.xyz/f
 #EXTINF:-1 tvg-logo="" group-title="ALWAN",ALWAN HD1 TEST
 https://sham-proxy.stvlp.workers.dev/?url=https://aln-plasma4k-extraali4k.b-cdn.net/order/aln1_1080.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="BeIn",BEINSPORTS1.4K
+#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BeIn",BEINSPORTS1.4K
 http://viptvptv.ddns.net/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title="BeIn",BEINSPORTS2.4K
+#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BeIn",BEINSPORTS2.4K
 http://viptvptv.ddns.net/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="" group-title="BeIn",BEINSPORTS3.4K
 http://viptvptv.ddns.net/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title="BeIn",BEINSPORTS4.4K
+#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BeIn",BEINSPORTS4.4K
 http://viptvptv.ddns.net/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title="BeIn",BEINSPORTS5.4K
+#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BeIn",BEINSPORTS5.4K
 http://viptvptv.ddns.net/live/ar/qa/bein/bein_sport_5_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title="BeIn",BEINSPORTS6.4K
+#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BeIn",BEINSPORTS6.4K
 http://viptvptv.ddns.net/live/ar/qa/bein/bein_sport_6_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title="BeIn",BEINSPORTS7.4K
+#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BeIn",BEINSPORTS7.4K
 http://viptvptv.ddns.net/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title="BeIn",BEINSPORTS8.4K
+#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BeIn",BEINSPORTS8.4K
 http://viptvptv.ddns.net/live/ar/qa/bein/bein_sport_8_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="" group-title="BeIn",BEINSPORTS9.4K
+#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BeIn",BEINSPORTS9.4K
 http://viptvptv.ddns.net/live/ar/qa/bein/bein_sport_9_hd/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT سوريا لايف",beIN Sports 1 HD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT سوريا لايف",beIN Sports 2 HD
@@ -785,6 +786,12 @@ http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 https://live.creacast.com/cna/stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/almagharibiatv.jpg" group-title="DZ",النهار الجزائرية
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://185.9.2.18/chid_927/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="DZ",البلاد الجزائرية
+http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_bilad/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="DZ",الهداف الجزائرية
+http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_heddaf/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="DZ",الحياة الجزائرية
+http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_hayat_algerie/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/284403Sat.png" group-title="المانيا",3SAT
@@ -1650,35 +1657,3 @@ https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.
 
 
 
-
-
-
-
-#EXTM3U
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 1 NM
-https://list.iptvcat.net/my_list/s/fedfc7b61fb1dc4567cecf8ad3950a3e.m3u8
-http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_bilad/index.m3u8
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 2 NM
-http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_heddaf/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_hayat_algerie/index.m3u8
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 3 NM
-http://152.237.230.84:8082/live/live/live1234/8.ts
-http://89.37.117.78:8080/live/3566988854267Ar/MPLWIPjd7Y/677041.ts?token=yyccdac.yXffbfy.X.yUUfyya.yHyadcybUy.X.y.EG.ts.e26c62e0a34eb9bb2ebef0b8214e1c7ed1dc5bd8dc5808ffa5a730dece204f10...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 4 NM
-http://103.28.88.174:2095/gazal05000plus2983/f316a19d30/142776?token=azzcbHy.aHcHH.X.UHacc.yHyadfadXc.X.y.EG.ts.63de856c8370f927dbb1700911783e4681029c9e9b9e52e1ed5bdd80d79bd4df.37069.VGhlIEVneXB0aWFuIENvbXBhbnkgZm9yIE1vYmlsZSBTZXJ2aWNlcyAoTW9iaW5pbCk=.YTNyb252aXhhLnRvcDo4MDgw
-http://89.37.117.78:8080/live/3566988854267Ar/MPLWIPjd7Y/677041.ts?token=yyccdac.yXffbfy.X.yUUfyya.yHyadcybUy.X.y.EG.ts.e26c62e0a34eb9bb2ebef0b8214e1c7ed1dc5bd8dc5808ffa5a730dece204f10...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 5 NM
-http://103.28.88.174:2095/gazal05000plus2983/f316a19d30/142777?token=azzcbHy.aHcHH.X.UHacc.yHyadfadXc.X.y.EG.ts.63de856c8370f927dbb1700911783e4681029c9e9b9e52e1ed5bdd80d79bd4df.37069.VGhlIEVneXB0aWFuIENvbXBhbnkgZm9yIE1vYmlsZSBTZXJ2aWNlcyAoTW9iaW5pbCk=.YTNyb252aXhhLnRvcDo4MDgw
-http://89.37.117.78:8080/live/3566988854267Ar/MPLWIPjd7Y/677042.ts?token=yyccdac.yXffbfy.X.yUUfyya.yHyadcybUy.X.y.EG.ts.e26c62e0a34eb9bb2ebef0b8214e1c7ed1dc5bd8dc5808ffa5a730dece204f10...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 6 NM
-http://103.28.88.174:2095/gazal05000plus2983/f316a19d30/142778?token=azzcbHy.aHcHH.X.UHacc.yHyadfadXc.X.y.EG.ts.63de856c8370f927dbb1700911783e4681029c9e9b9e52e1ed5bdd80d79bd4df.37069.VGhlIEVneXB0aWFuIENvbXBhbnkgZm9yIE1vYmlsZSBTZXJ2aWNlcyAoTW9iaW5pbCk=.YTNyb252aXhhLnRvcDo4MDgw
-http://89.37.117.78:8080/live/3566988854267Ar/MPLWIPjd7Y/677043.ts?token=yyccdac.yXffbfy.X.yUUfyya.yHyadcybUy.X.y.EG.ts.e26c62e0a34eb9bb2ebef0b8214e1c7ed1dc5bd8dc5808ffa5a730dece204f10...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 7 NM
-http://103.28.88.174:2095/gazal05000plus2983/f316a19d30/142779?token=azzcbHy.aHcHH.X.UHacc.yHyadfadXc.X.y.EG.ts.63de856c8370f927dbb1700911783e4681029c9e9b9e52e1ed5bdd80d79bd4df.37069.VGhlIEVneXB0aWFuIENvbXBhbnkgZm9yIE1vYmlsZSBTZXJ2aWNlcyAoTW9iaW5pbCk=.YTNyb252aXhhLnRvcDo4MDgw
-http://89.37.117.78:8080/live/3566988854267Ar/MPLWIPjd7Y/677044.ts?token=yyccdac.yXffbfy.X.yUUfyya.yHyadcybUy.X.y.EG.ts.e26c62e0a34eb9bb2ebef0b8214e1c7ed1dc5bd8dc5808ffa5a730dece204f10...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 8 NM
-http://103.28.88.174:2095/gazal05000plus2983/f316a19d30/142780?token=azzcbHy.aHcHH.X.UHacc.yHyadfadXc.X.y.EG.ts.63de856c8370f927dbb1700911783e4681029c9e9b9e52e1ed5bdd80d79bd4df.37069.VGhlIEVneXB0aWFuIENvbXBhbnkgZm9yIE1vYmlsZSBTZXJ2aWNlcyAoTW9iaW5pbCk=.YTNyb252aXhhLnRvcDo4MDgw
-http://89.37.117.78:8080/live/3566988854267Ar/MPLWIPjd7Y/677045.ts?token=yyccdac.yXffbfy.X.yUUfyya.yHyadcybUy.X.y.EG.ts.e26c62e0a34eb9bb2ebef0b8214e1c7ed1dc5bd8dc5808ffa5a730dece204f10...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/OIP.4fmoSJRcaIyDLxi-DSbOeQHaHk?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="BEIN SPORT |NM|",|NM| | BEIN SPORT 9 NM
-http://103.28.88.174:2095/gazal05000plus2983/f316a19d30/142781?token=azzcbHy.aHcHH.X.UHacc.yHyadfadXc.X.y.EG.ts.63de856c8370f927dbb1700911783e4681029c9e9b9e52e1ed5bdd80d79bd4df.37069.VGhlIEVneXB0aWFuIENvbXBhbnkgZm9yIE1vYmlsZSBTZXJ2aWNlcyAoTW9iaW5pbCk=.YTNyb252aXhhLnRvcDo4MDgw
-http://89.37.117.78:8080/live/3566988854267Ar/MPLWIPjd7Y/677046.ts?token=yyccdac.yXffbfy.X.yUUfyya.yHyadcybUy.X.y.EG.ts.e26c62e0a34eb9bb2ebef0b8214e1c7ed1dc5bd8dc5808ffa5a730dece204f10...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==
