@@ -107,13 +107,13 @@ http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_5_hd/tracks-v1a1/mono.ts.m3u8
 http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_6_hd/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 1 (multi)
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.stvlp.workers.dev/SUPERTV_1.m3u8
+https://super-livetv.stvlp.workers.dev/SUPERTV_1.m3u8
 #EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 2 (multi)
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.stvlp.workers.dev/SUPERTV_2.m3u8
+https://super-livetv.stvlp.workers.dev/SUPERTV_2.m3u8
 #EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 3 (multi)
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.stvlp.workers.dev/SUPERTV_3.m3u8
+https://super-livetv.stvlp.workers.dev/SUPERTV_3.m3u8
 #EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 4 (multi)
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.stvlp.workers.dev/SUPERTV_4.m3u8
+https://super-livetv.stvlp.workers.dev/SUPERTV_4.m3u8
 
 #EXTINF:-1 tvg-logo="https://up6.cc/2025/04/174489786002881.png" group-title="beIN Sports SD",beIN Sports 1
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://beinsd.kianezidi0.workers.dev/beee2.m3u8
