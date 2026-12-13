@@ -26,18 +26,18 @@ https://blc2cr.linkip.org/live/90102_.m3u8?play=
 https://blc2cr.linkip.org/live/90103_.m3u8?play=
 #EXTINF:-1 tvg-logo="https://img.otf-tv.com/img/balance_225254.jpg" group-title="قرآن كريم",أحمد العجمي
 https://blc2cr.linkip.org/live/90104_.m3u8?play=
-#EXTINF:-1 tvg-logo="https://tolerance-teach-developments-commons.trycloudflare.com/logo/l/4243" group-title="BEIN SPORT DZ",beIN:Sport1.4K+
-https://tolerance-teach-developments-commons.trycloudflare.com/p/live/dilan/dilan/4243.ts
-#EXTINF:-1 tvg-logo="https://tolerance-teach-developments-commons.trycloudflare.com/logo/l/4244" group-title="BEIN SPORT DZ",beIN:Sport1.H265+
-https://tolerance-teach-developments-commons.trycloudflare.com/p/live/dilan/dilan/4244.ts
-#EXTINF:-1 tvg-logo="https://tolerance-teach-developments-commons.trycloudflare.com/logo/l/4240" group-title="BEIN SPORT DZ",beIN:Sport1.QHD+
-https://tolerance-teach-developments-commons.trycloudflare.com/p/live/dilan/dilan/4240.ts
-#EXTINF:-1 tvg-logo="https://tolerance-teach-developments-commons.trycloudflare.com/logo/l/4237" group-title="BEIN SPORT DZ",beIN:Sport1.QSD+
-https://tolerance-teach-developments-commons.trycloudflare.com/p/live/dilan/dilan/4237.ts
-#EXTINF:-1 tvg-logo="https://tolerance-teach-developments-commons.trycloudflare.com/logo/l/4245" group-title="BEIN SPORT DZ",beIN:Sport2.4K+
-https://tolerance-teach-developments-commons.trycloudflare.com/p/live/dilan/dilan/4245.ts
-#EXTINF:-1 tvg-logo="https://tolerance-teach-developments-commons.trycloudflare.com/logo/l/4246" group-title="BEIN SPORT DZ",beIN:Sport2.H265+
-https://tolerance-teach-developments-commons.trycloudflare.com/p/live/dilan/dilan/4246.ts
+#EXTINF:-1 tvg-name="beIN SPORTS 1" group-title="beIN SPORTS 1080P",beIN SPORTS 1
+http://x38.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 2" group-title="beIN SPORTS 1080P",beIN SPORTS 2
+http://x36.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 3" group-title="beIN SPORTS 1080P",beIN SPORTS 3
+http://x34.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 4" group-title="beIN SPORTS 1080P",beIN SPORTS 4
+http://x33.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 5" group-title="beIN SPORTS 1080P",beIN SPORTS 5
+http://x37.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 6" group-title="beIN SPORTS 1080P",beIN SPORTS 6
+http://x37.new-redirect.online/page/6b3a8080a1f64be6910f5d9e4657615f/index.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="Bein Sports 4K",Bein Sports 1 4K
 http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="Bein Sports 4K",Bein Sports 2 4K
