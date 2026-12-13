@@ -113,6 +113,14 @@ https://amirtv-gate.odrive695.workers.dev/p/152d1b9864aaf0d9.m3u8
 https://amirtv-gate.odrive695.workers.dev/p/0c19e6de09b286a0.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 3 576p
 https://amirtv-gate.odrive695.workers.dev/p/5b3950089addd62e.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 4 1080p 
+https://amirtv-gate.odrive695.workers.dev/p/f12aff8e16f32f8f.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 4 720p
+https://amirtv-gate.odrive695.workers.dev/p/c48a379c495ffe96.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 4 576p
+https://amirtv-gate.odrive695.workers.dev/p/3d5cbad552e9e7a3.m3u8
+
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports",Alwan Sport 1 - ألوان الرياضية 1
 https://aln-plasma4k-extraali4k.b-cdn.net/order/aln1_1080.m3u8
