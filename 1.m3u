@@ -42,16 +42,17 @@ http://x37.new-redirect.online/page/6b3a8080a1f64be6910f5d9e4657615f/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="TOD-TV ", TOD-TV 4K
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 1 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV  
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 1 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-falcone_1
 http://edge01.cdn.omxx.net:80/live/ku/ku/unit/falcone_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 1 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-sima_sport 1 
 http://edge01.cdn.omxx.net:80/live/ku/ku/unit/sima_sport/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 1 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 1 hd
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 2 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-falcone 2 
 http://edge01.cdn.omxx.net:80/live/ku/ku/unit/falcone_2/index.m3u8
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 3
