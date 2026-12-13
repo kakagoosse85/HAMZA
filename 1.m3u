@@ -38,6 +38,64 @@ http://x33.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8
 http://x37.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8
 #EXTINF:-1 tvg-name="beIN SPORTS 6" group-title="beIN SPORTS 1080P",beIN SPORTS 6
 http://x37.new-redirect.online/page/6b3a8080a1f64be6910f5d9e4657615f/index.m3u8
+
+#EXTINF:-1 tvg-id="60" tvg-name="beIN Boomerang" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/0000_Boomerang_tv_logo.png" group-title="beIN ENTERTAINMENT",beIN Boomerang
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/082/index.m3u8?t=AfgLLAkiBtQujc5VxzKAVg&e=1797146798
+#EXTINF:-1 tvg-id="61" tvg-name="beIN Jeem - 1" tvg-logo="https://assets.bein.com/mena/sites/3/2020/06/Jeem-HD-1-01.png" group-title="beIN ENTERTAINMENT",beIN Jeem - 1
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/075/index.m3u8?t=C5IPVtwLemNbLVpiRx0c_Q&e=1797146798
+#EXTINF:-1 tvg-id="61" tvg-name="beIN Jeem - 2" tvg-logo="https://assets.bein.com/mena/sites/3/2020/06/Jeem-HD-1-01.png" group-title="beIN ENTERTAINMENT",beIN Jeem - 2
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://www.elahmad.coo/tv/radiant.php?id=jscc1
+#EXTINF:-1 tvg-id="62" tvg-name="beIN Baraem" tvg-logo="https://www.bein.com/en/wp-content/uploads/sites/3/2020/06/Bara3em-1.png" group-title="beIN ENTERTAINMENT",beIN Baraem
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/070/index.m3u8?t=r4dk40i8VjrMFyc0NUwYyA&e=1797146798
+#EXTINF:-1 tvg-id="63" tvg-name="beIN Fatafeat" tvg-logo="https://www.bein.com/en/wp-content/uploads/sites/3/2020/06/FATAFEAT-1.png" group-title="beIN ENTERTAINMENT",beIN Fatafeat
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/073/index.m3u8?t=lGIqySzvSm4W9r4c5MmiKQ&e=1797146798
+#EXTINF:-1 tvg-id="64" tvg-name="beIN Drama" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/DRAMA_DIGITAL_Mono.png" group-title="beIN ENTERTAINMENT",beIN Drama
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/072/index.m3u8?t=wfOap-jeZpduQk6OVkQLug&e=1797146798
+#EXTINF:-1 tvg-id="65" tvg-name="beIN Gourmet" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/GOURMET_DIGITAL_Mono.png" group-title="beIN ENTERTAINMENT",beIN Gourmet
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/074/index.m3u8?t=SZItv55K0PhjEXSTyA2ywg&e=1797146798
+#EXTINF:-1 tvg-id="66" tvg-name="beIN Series 1" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/SERIES1_DIGITAL_Mono.png" group-title="beIN ENTERTAINMENT",beIN Series 1
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/080/index.m3u8?t=c5af3xubiHCsfyT9-N9L3A&e=1797146798
+#EXTINF:-1 tvg-id="67" tvg-name="beIN Series 2" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/SERIES2_DIGITAL_Mono.png" group-title="beIN ENTERTAINMENT",beIN Series 2
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/081/index.m3u8?t=FuJ5dE42i6bwrFX4pgPTDg&e=1797146798
+#EXTINF:-1 tvg-id="68" tvg-name="beIN Movies 1" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/MOVIES1_PREMIERE_DIGITAL_Mono.png" group-title="beIN ENTERTAINMENT",beIN Movies 1
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/076/index.m3u8?t=7yW5pXt68v7zDKi3P0yN4A&e=1797146799
+#EXTINF:-1 tvg-id="69" tvg-name="beIN Movies 2" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/MOVIES2_ACTION_DIGITAL_Mono.png" group-title="beIN ENTERTAINMENT",beIN Movies 2
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/077/index.m3u8?t=Ztq9dIgIvTLZDHmtvsH1Hw&e=1797146799
+#EXTINF:-1 tvg-id="70" tvg-name="beIN Movies 3" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/MOVIES3_DRAMA_DIGITAL_Mono.png" group-title="beIN ENTERTAINMENT",beIN Movies 3
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/078/index.m3u8?t=gYDnTski54ucL1cbmstuGw&e=1797146799
+#EXTINF:-1 tvg-id="71" tvg-name="beIN Movies 4" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/MOVIES4_FAMILY_DIGITAL_Mono.png" group-title="beIN ENTERTAINMENT",beIN Movies 4
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/079/index.m3u8?t=Sg2D5E83c6Ye0jIAIPwnZg&e=1797146799
+#EXTINF:-1 tvg-id="1420" tvg-name="beIN BOX OFFICE" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/BoxOffice1_DIGITAL_Mono.png" group-title="beIN ENTERTAINMENT",beIN BOX OFFICE
+#EXTVLCOPT:http-referrer=http://yacinneeee.live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://ar.ycncdn.online/live/801/index.m3u8?t=XcFlvV6F7MPdWGmeszXEew&e=1797146799
+
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="Bein Sports 4K",Bein Sports 1 4K
 http://4k.cyberpro.us.ci/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="Bein Sports 4K",Bein Sports 2 4K
