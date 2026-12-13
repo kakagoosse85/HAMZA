@@ -97,10 +97,16 @@ https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT HD",Bein Sports 1 HD 1
 https://pita-proxy.khaled26101992.workers.dev/?u=https%3A%2F%2Fsmall-mouse-6148.yusfhaval131.workers.dev%2Fchanles1%2Fplaylist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 1 - ألوان الرياضية 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 1 1080p
+https://amirtv-gate.odrive695.workers.dev/p/7b62e3a1d162154f.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 1 720p
 https://amirtv-gate.odrive695.workers.dev/p/7bd0c0fa3619f219.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 2 1080p H.264
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 2 1080p 
 https://amirtv-gate.odrive695.workers.dev/p/eef0fa416f022eca.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 2 720p
+https://amirtv-gate.odrive695.workers.dev/p/7cb68087b92f911d.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 2 576p
+https://amirtv-gate.odrive695.workers.dev/p/078d76dfa1feeb9b.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports",Alwan Sport 1 - ألوان الرياضية 1
 https://aln-plasma4k-extraali4k.b-cdn.net/order/aln1_1080.m3u8
