@@ -39,6 +39,28 @@ http://x37.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8
 #EXTINF:-1 tvg-name="beIN SPORTS 6" group-title="beIN SPORTS 1080P",beIN SPORTS 6
 http://x37.new-redirect.online/page/6b3a8080a1f64be6910f5d9e4657615f/index.m3u8
 
+
+#EXTINF:-1 tvg-id="bein1" group-title="بين سبورت FHD",بين سبورت 1
+http://abody.optikl.ink/os/main.m3u8?id=4128&cat=333
+
+#EXTINF:-1 tvg-id="bein2" group-title="بين سبورت FHD",بين سبورت 2
+http://abody.optikl.ink/os/main.m3u8?id=4129&cat=333
+
+#EXTINF:-1 tvg-id="bein3" group-title="بين سبورت FHD",بين سبورت 3
+http://abody.optikl.ink/os/main.m3u8?id=4132&cat=333
+
+#EXTINF:-1 tvg-id="bein4" group-title="بين سبورت FHD",بين سبورت 4
+http://abody.optikl.ink/os/main.m3u8?id=4134&cat=333
+
+#EXTINF:-1 tvg-id="bein5" group-title="بين سبورت FHD",بين سبورت 5
+http://abody.optikl.ink/os/main.m3u8?id=4136&cat=333
+
+#EXTINF:-1 tvg-id="bein6" group-title="بين سبورت FHD",بين سبورت 6
+http://abody.optikl.ink/os/main.m3u8?id=4138&cat=333
+
+#EXTINF:-1 tvg-id="bein7" group-title="بين سبورت FHD",بين سبورت 7
+http://abody.optikl.ink/os/main.m3u8?id=4139&cat=333
+
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="TOD-TV ", TOD-TV 4K
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV  
