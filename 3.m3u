@@ -37,42 +37,7 @@ https://blcco.linkip.org/live/1752_.m3u8
 https://blcco.linkip.org/live/1751_.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ISLAMIC",الأوحد
 https://blcco.linkip.org/live/1743_.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 1 S1
-https://blcco.linkip.org/live/3461_.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 1 S2
-http://coco3-cdn.cfd:8085/alwan-1/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 2 S1
-https://blcco.linkip.org/live/3460_.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 2 S2
-http://coco3-cdn.cfd:8085/alwan-2/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 3 S1
-https://blcco.linkip.org/live/3459_.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 3 S2
-http://coco3-cdn.cfd:8085/alwan-3/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 4 S1
-https://blcco.linkip.org/live/3458_.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 4 S2
-http://coco3-cdn.cfd:8085/alwan-4/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 5 S1
-https://blcco.linkip.org/live/3457_.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 5 S2
-http://coco3-cdn.cfd:8085/alwan-5/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 6 S1
-https://blcco.linkip.org/live/3456_.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="ALWAN SPORTS HD",ALWAN SPORTS 6 S2
-http://coco3-cdn.cfd:8085/alwan-6/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="BEIN SPORTS STRONG",BEIN SPORTS 1 STRONG
-http://mag.tiger-ott.net/live/KEBD2U/7F8W2T/242255.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="BEIN SPORTS STRONG",BEIN SPORTS 2 STRONG
-http://mag.tiger-ott.net/live/KEBD2U/7F8W2T/242254.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="BEIN SPORTS STRONG",BEIN SPORTS 3 STRONG
-http://mag.tiger-ott.net/live/KEBD2U/7F8W2T/242253.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="BEIN SPORTS STRONG",BEIN SPORTS 4 STRONG
-http://mag.tiger-ott.net/live/KEBD2U/7F8W2T/242252.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="BEIN SPORTS STRONG",BEIN SPORTS 5 STRONG
-http://mag.tiger-ott.net/live/KEBD2U/7F8W2T/242251.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="بين سبورت SD",BEIN SPORTS 1 SD
-http://mag.tiger-ott.net/live/KEBD2U/7F8W2T/242255.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="بين سبورت SD",BEIN SPORTS 2 SD
 http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652373?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ
 #EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="بين سبورت SD",BEIN SPORTS 3 SD
@@ -125,16 +90,7 @@ http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652339?token=ShJdY2ZmQQNHCmMZC
 http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652340?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ
 #EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="بين سبورت FHD",BEIN SPORTS FHD 9
 http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652341?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Al Fajer TV HD",Al Fajer TV HD1
-https://blcco.linkip.org/live/1114_.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Al Fajer TV HD",Al Fajer TV HD2
-https://blcco.linkip.org/live/1113_.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Al Fajer TV HD",Al Fajer TV HD3
-https://blcco.linkip.org/live/1112_.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Al Fajer TV HD",Al Fajer TV HD4
-https://blcco.linkip.org/live/1111_.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Al Fajer TV HD",Al Fajer TV HD5
-https://blcco.linkip.org/live/1110_.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="شبكة الأعلام العراقي",العراقية العامة
 https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://" group-title="شبكة الأعلام العراقي",العراقية الأخبارية
@@ -151,24 +107,7 @@ https://imn-live.esite-lab.com/hls/iraqia-turkmen.m3u8
 https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/abudhabi_sports_1/abudhabi_sports_1_hls_nd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Abu Dhabi Sports 2 (1080p)
 https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/abudhabi_sports_2/abudhabi_sports_2_hls_nd/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Alkass Five (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass5-p/main.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Alkass Four (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass4-p/main.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Alkass One (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass1-p/main.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Alkass Seven (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass7-p/main.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Alkass SHOOF (1080p)
-https://liveeu-gcp.alkassdigital.net/shooflive/main.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Alkass SHOOF 2 (1080p)
-https://liveeu-gcp.alkassdigital.net/shooflive2/main.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Alkass Six (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass6-p/main.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Alkass Three (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass3-p/main.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Alkass Two (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass2-p/main.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Bahrain Sports 1 (720p) [Not 24/7]
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Sports",Bahrain Sports 2 (720p) [Not 24/7]
