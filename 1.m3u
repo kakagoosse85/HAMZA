@@ -26,22 +26,11 @@ https://blc2cr.linkip.org/live/90102_.m3u8?play=
 https://blc2cr.linkip.org/live/90103_.m3u8?play=
 #EXTINF:-1 tvg-logo="https://img.otf-tv.com/img/balance_225254.jpg" group-title="قرآن كريم",أحمد العجمي
 https://blc2cr.linkip.org/live/90104_.m3u8?play=
-#EXTINF:-1 tvg-name="beIN SPORTS 1" group-title="beIN SPORTS 1080P",beIN SPORTS 1
-http://x38.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8
-#EXTINF:-1 tvg-name="beIN SPORTS 2" group-title="beIN SPORTS 1080P",beIN SPORTS 2
-http://x36.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8
-#EXTINF:-1 tvg-name="beIN SPORTS 3" group-title="beIN SPORTS 1080P",beIN SPORTS 3
-http://x34.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8
-#EXTINF:-1 tvg-name="beIN SPORTS 4" group-title="beIN SPORTS 1080P",beIN SPORTS 4
-http://x33.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8
-#EXTINF:-1 tvg-name="beIN SPORTS 5" group-title="beIN SPORTS 1080P",beIN SPORTS 5
-http://x37.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8
-#EXTINF:-1 tvg-name="beIN SPORTS 6" group-title="beIN SPORTS 1080P",beIN SPORTS 6
-http://x37.new-redirect.online/page/6b3a8080a1f64be6910f5d9e4657615f/index.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="TOD-TV ", TOD-TV 4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV  
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD1
@@ -56,6 +45,7 @@ http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
 http://edge01.cdn.omxx.net:80/live/ku/ku/unit/falcone_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-falcone 2 
 http://edge01.cdn.omxx.net:80/live/ku/ku/unit/falcone_2/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 2 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 3
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
