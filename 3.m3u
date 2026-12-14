@@ -5317,11 +5317,11 @@ https://vavoo.to/live2/play3/3830483196.m3u8
 https://vavoo.to/live2/play3/2746351095.m3u8
 #EXTVLCOPT:http-user-agent=VAVOO/2.6
 #EXTVLCOPT:http-referrer=https://vavoo.tv
-#EXTINF:-1 group-title="Arabia" tvg-name="BEIN AFC1 SD", BEIN AFC1 SD
+#EXTINF:-1 group-title="BEIN SPORTS" tvg-name="BEIN AFC1 SD", BEIN AFC1 SD
 https://vavoo.to/live2/play3/1528114085.m3u8
 #EXTVLCOPT:http-user-agent=VAVOO/2.6
 #EXTVLCOPT:http-referrer=https://vavoo.tv
-#EXTINF:-1 group-title="Arabia" tvg-name="BEIN SPORTS 2", BEIN SPORTS 2
+#EXTINF:-1 group-title="BEIN SPORTS" tvg-name="BEIN SPORTS 2", BEIN SPORTS 2
 https://vavoo.to/live2/play3/1045633767.m3u8
 #EXTVLCOPT:http-user-agent=VAVOO/2.6
 #EXTVLCOPT:http-referrer=https://vavoo.tv
@@ -25633,7 +25633,7 @@ https://vavoo.to/live2/play3/942180218.m3u8
 https://vavoo.to/live2/play3/2644938072.m3u8
 #EXTVLCOPT:http-user-agent=VAVOO/2.6
 #EXTVLCOPT:http-referrer=https://vavoo.tv
-#EXTINF:-1 group-title="Arabia" tvg-name="BEIN SPORTS 2 HD", BEIN SPORTS 2 HD
+#EXTINF:-1 group-title="BEIN SPORTS" tvg-name="BEIN SPORTS 2 HD", BEIN SPORTS 2 HD
 https://vavoo.to/live2/play3/3044642078.m3u8
 #EXTVLCOPT:http-user-agent=VAVOO/2.6
 #EXTVLCOPT:http-referrer=https://vavoo.tv
