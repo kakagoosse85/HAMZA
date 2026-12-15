@@ -1167,8 +1167,12 @@ https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/li
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/081/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",Aflam_1_HD
-https://amirtv-gate.odrive695.workers.dev/p/dd57ee0d9cb4313f.m3u8
+#EXTINF:-1 tvg-logo="" group-title="OSN",OSN Series Prime SD
+http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="OSN",Yahala Bil Arabi
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="OSN",OSN Yahala 
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://img.otf-tv.com/img/balance_168857.jpg" group-title="ماجستيك",📡Majestic Action
