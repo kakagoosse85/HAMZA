@@ -904,7 +904,8 @@ http://api.353505.xyz:80/live/123/123/3049.ts
 #EXTINF:-1 group-title="Kurdish TV",Super Kids
 http://api.353505.xyz:80/live/123/123/3050.ts
 
-
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",Baraem_HD
+https://raw.githubusercontent.com/amirapp123/ammir/refs/heads/main/appamir/Baraem_HD.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN Boomerang
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/082/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN DRAMA
