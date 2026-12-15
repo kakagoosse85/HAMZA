@@ -29,6 +29,10 @@ https://blc2cr.linkip.org/live/90104_.m3u8?play=
 
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-1-FHD
 https://amirtv-gate.odrive695.workers.dev/p/53173a1748249f5b.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-01-FHD
+https://amirtv-gate.odrive695.workers.dev/p/81d2be4d10accc5a.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-2-FHD
+https://amirtv-gate.odrive695.workers.dev/p/fbeb48dcbb0914bc.m3u8
 
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="TOD-TV ", TOD-TV 4K
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
