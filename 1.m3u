@@ -52,6 +52,25 @@ https://amirtv-gate.odrive695.workers.dev/p/14b2d702546ed565.m3u8
 https://amirtv-gate.odrive695.workers.dev/p/debdf7e622413ba5.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-9-FHD
 https://amirtv-gate.odrive695.workers.dev/p/5614ac1c4b44355f.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-1-
+https://amirtv-gate.odrive695.workers.dev/p/9cf6313e160bfde8.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-2-
+https://amirtv-gate.odrive695.workers.dev/p/2fd8a7e4dadf523b.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-3-
+https://amirtv-gate.odrive695.workers.dev/p/78b0568b83d650fc.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-4-
+https://amirtv-gate.odrive695.workers.dev/p/2a7004eaf6e60529.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-5-
+https://amirtv-gate.odrive695.workers.dev/p/2a4ba6be75f35858.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-6-
+https://amirtv-gate.odrive695.workers.dev/p/27f7aaecf1c860c2.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-7-
+https://amirtv-gate.odrive695.workers.dev/p/6bc9b87ef05d68ff.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-8-
+https://amirtv-gate.odrive695.workers.dev/p/aae7bbeefa07f7a9.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-9-
+https://amirtv-gate.odrive695.workers.dev/p/1a6a7e2c5873cb6f.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="TOD-TV ", TOD-TV 4K
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
