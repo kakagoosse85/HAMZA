@@ -154,16 +154,6 @@ https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT HD",Bein Sports 1 HD 1
 https://pita-proxy.khaled26101992.workers.dev/?u=https%3A%2F%2Fsmall-mouse-6148.yusfhaval131.workers.dev%2Fchanles1%2Fplaylist.m3u8
 
-#EXTINF:-1 tvg-id="AlwanSport1.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S2",Alwan Sport 1 - ألوان الرياضية 1
-https://vavoo.to/live2/play3/1110589244.m3u8
-#EXTINF:-1 tvg-id="AlwanSport1.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S2",Alwan Sport 1 - ألوان الرياضية 1
-https://vavoo.to/live2/play3/782887821.m3u8
-
-#EXTINF:-1 tvg-id="AlwanSport2.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_2.png" group-title="Alwan Sports S2",Alwan Sport 2 - ألوان الرياضية 2
-https://vavoo.to/live2/play3/1045633767.m3u8
-
-#EXTINF:-1 tvg-id="AlwanSport3.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_3.png" group-title="Alwan Sports S2",Alwan Sport 3 - ألوان الرياضية 3
-https://vavoo.to/live2/play3/2740779921.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 1 1080p
 https://amirtv-gate.odrive695.workers.dev/p/7b62e3a1d162154f.m3u8
@@ -931,6 +921,10 @@ https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/li
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/080/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",beIN series 2 (HD)
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://ar.ycncdn.online/live/081/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="" group-title="Ben Entertainment",Aflam_1_HD
+https://amirtv-gate.odrive695.workers.dev/p/dd57ee0d9cb4313f.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://img.otf-tv.com/img/balance_168857.jpg" group-title="ماجستيك",📡Majestic Action
