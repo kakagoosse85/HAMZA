@@ -28,174 +28,112 @@ https://blc2cr.linkip.org/live/90103_.m3u8?play=
 https://blc2cr.linkip.org/live/90104_.m3u8?play=
 
 
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN_SPORTS_GLOBAL
-https://amirtv-gate.odrive695.workers.dev/p/4832c1082c6e26d8.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN_SPORTS_NEWS
-https://amirtv-gate.odrive695.workers.dev/p/3dbd0f9203d407d8.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-1-FHD
-https://amirtv-gate.odrive695.workers.dev/p/53173a1748249f5b.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-01-FHD
-https://amirtv-gate.odrive695.workers.dev/p/81d2be4d10accc5a.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-2-FHD
-https://amirtv-gate.odrive695.workers.dev/p/fbeb48dcbb0914bc.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-3-FHD
-https://amirtv-gate.odrive695.workers.dev/p/cbbc41c5ba120aec.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-4-FHD
-https://amirtv-gate.odrive695.workers.dev/p/993721e2768d4a02.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-5-FHD
-https://amirtv-gate.odrive695.workers.dev/p/dc760b31155025d9.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-6-FHD
-https://amirtv-gate.odrive695.workers.dev/p/ab074bfcc0e782fc.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-7-FHD
-https://amirtv-gate.odrive695.workers.dev/p/14b2d702546ed565.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-8-FHD
-https://amirtv-gate.odrive695.workers.dev/p/debdf7e622413ba5.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-9-FHD
-https://amirtv-gate.odrive695.workers.dev/p/5614ac1c4b44355f.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-1-
-https://amirtv-gate.odrive695.workers.dev/p/9cf6313e160bfde8.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-2-
-https://amirtv-gate.odrive695.workers.dev/p/2fd8a7e4dadf523b.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-3-
-https://amirtv-gate.odrive695.workers.dev/p/78b0568b83d650fc.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-4-
-https://amirtv-gate.odrive695.workers.dev/p/2a7004eaf6e60529.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-5-
-https://amirtv-gate.odrive695.workers.dev/p/2a4ba6be75f35858.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-6-
-https://amirtv-gate.odrive695.workers.dev/p/27f7aaecf1c860c2.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-7-
-https://amirtv-gate.odrive695.workers.dev/p/6bc9b87ef05d68ff.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-8-
-https://amirtv-gate.odrive695.workers.dev/p/aae7bbeefa07f7a9.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="BEIN-SPORTS-FHD", BEIN-SPORTS-9-
-https://amirtv-gate.odrive695.workers.dev/p/1a6a7e2c5873cb6f.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="TOD-TV ", TOD-TV 4K
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="بين سبور سرفر 1 ", TOD-TV 4K
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV  
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV  
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD1
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD1
 https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363df15/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNkZjE1OjE3OTczMjc0NTQ4NTI6Y2RubGl2ZXR2LnR2OjI2YTE2NDNhMjJiNTg4MTEuOGQxZDk0NDk0ODY2YzhjOWU1OTI4NDhkY2M4Zjk3Mzc3ZDcyY2NhNTlhN2Y5YzYwOTJlZjU4OTA4ODY0ODIyMA
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-sima_sport 1 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-sima_sport 1 
 http://edge01.cdn.omxx.net:80/live/ku/ku/unit/sima_sport/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 1 hd
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 1 hd
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 2 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 2 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-falcone 1 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-falcone 1 
 http://edge01.cdn.omxx.net:80/live/ku/ku/unit/falcone_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-falcone 2 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-falcone 2 
 http://edge01.cdn.omxx.net:80/live/ku/ku/unit/falcone_2/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 2 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 2 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 3
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 3
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 3hd
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 3hd
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 4 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 4 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 4 hd
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 4 hd
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ",TOD-TV 5 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ",TOD-TV 5 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ",TOD-TV 5hd 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ",TOD-TV 5hd 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_5_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 6 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 6 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 6hd
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 6hd
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_6_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 7 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 7 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 7hd
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 7hd
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_7_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 8 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 8 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 8hd 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 8hd 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_8_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 9 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 9 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 9hd 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV 9hd 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_9_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV  XTRA 1 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV  XTRA 1 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 2 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV XTRA 2 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 3 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV XTRA 3 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 4 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV XTRA 4 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ",TOD-TV XTRA 5 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ",TOD-TV XTRA 5 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 6 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV XTRA 6 
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
 
 
-#EXTINF:-1 tvg-id="bein1" tvg-name="BEIN SPORTS HD 1 (Server 1)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-7d656c60-0416-4ecb-b01d-fdf9bb489b0d.png" group-title="BEIN SPORTS AR",beIN Sport 1
+#EXTINF:-1 tvg-id="bein1" tvg-name="بين سبور سرفر 2" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-7d656c60-0416-4ecb-b01d-fdf9bb489b0d.png" group-title="بين سبور سرفر 2",beIN Sport 1
 https://balance.footballii.ir/hls2/bein1.m3u8
-#EXTINF:-1 tvg-id="bein1" tvg-name="BEIN SPORTS HD 1 (Server 2)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-7d656c60-0416-4ecb-b01d-fdf9bb489b0d.png" group-title="BEIN SPORTS AR",beIN Sport 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
-#EXTINF:-1 tvg-id="bein2" tvg-name="BEIN SPORTS HD 2 (Server 1)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-d83286ba-3e3a-457e-a86f-c934a8259528.png" group-title="BEIN SPORTS AR",beIN Sport 2
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
-#EXTINF:-1 tvg-id="bein2" tvg-name="BEIN SPORTS HD 2 (Server 2)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-d83286ba-3e3a-457e-a86f-c934a8259528.png" group-title="BEIN SPORTS AR",beIN Sport 2
+#EXTINF:-1 tvg-id="bein2" tvg-name="بين سبور سرفر 2" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-d83286ba-3e3a-457e-a86f-c934a8259528.png" group-title="بين سبور سرفر 2",beIN Sport 2
 https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8
-#EXTINF:-1 tvg-id="bein3" tvg-name="BEIN SPORTS HD 3 (Server 1)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-23e3aa25-92ba-4493-98a5-c821a83cac64.png" group-title="BEIN SPORTS AR",beIN Sport 3
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
-#EXTINF:-1 tvg-id="bein3" tvg-name="BEIN SPORTS HD 3 (Server 2)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-23e3aa25-92ba-4493-98a5-c821a83cac64.png" group-title="BEIN SPORTS AR",beIN Sport 3
+#EXTINF:-1 tvg-id="bein3" tvg-name="BEIN SPORTS HD 3 (Server 2)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-23e3aa25-92ba-4493-98a5-c821a83cac64.png" group-title="بين سبور سرفر 2",beIN Sport 3
 https://late-dawn-78ab.aryaaziz51.workers.dev/bein3.m3u8
-#EXTINF:-1 tvg-name="beIN Sport 4"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-4.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 4
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
-#EXTINF:-1 tvg-name="beIN Sport 5"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-5.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 5
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8
-#EXTINF:-1 tvg-name="beIN Sport 6"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-6.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 6
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8
-#EXTINF:-1 tvg-name="beIN Sport 7"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-7225fe18-08e4-41e0-907e-491103309baf.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 7
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/index.m3u8
-#EXTINF:-1 tvg-name="beIN Sport 8"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/xoCWfJ2p.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_hd/index.m3u8
-#EXTINF:-1 tvg-name="beIN Sport 9"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/tYxzMDEU.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 9
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/index.m3u8
-#EXTINF:-1 tvg-name="BEIN SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/RLrMBlm-w.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",BEIN SPORT
+#EXTINF:-1 tvg-name="BEIN SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/RLrMBlm-w.png"tvg-chno=""group-title="بين سبور سرفر 2",BEIN SPORT
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 1 FHD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",Bein Sports 1 FHD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://krikartv4k.shaqlawatvworkersdev.workers.dev/b1s/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 2 FHD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",Bein Sports 2 FHD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://krikartv4k.shaqlawatvworkersdev.workers.dev/b2s/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 3 FHD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",Bein Sports 3 FHD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://krikartv4k.shaqlawatvworkersdev.workers.dev/b3s/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 4 FHD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",Bein Sports 4 FHD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://krikartv4k.shaqlawatvworkersdev.workers.dev/b4s/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 5 FHD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",Bein Sports 5 FHD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://krikartv4k.shaqlawatvworkersdev.workers.dev/b5s/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 7 FHD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",Bein Sports 7 FHD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORTFHD",Bein Sports 8 FHD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",Bein Sports 8 FHD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",Bein Sports 9 FHD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",Bein Sports 9 FHD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",beIN Sports English 1
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",beIN Sports English 1
 http://27.124.71.27/beIN_Sports_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",beIN Sports English 2
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",beIN Sports English 2
 http://27.124.71.27/beIN_Sports_2/index.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT FHD",beIN Sports English 3
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",beIN Sports English 3
 http://27.124.71.27/beIN_Sports_3/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT HD",Bein Sports 1 HD 1
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 1 HD 1
 https://aln-plasma4k-extraali4k.b-cdn.net/order/aln1_1080.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT HD",Bein Sports 1 HD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 1 HD  2
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=06
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT HD",Bein Sports 2 HD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 2 HD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=07
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT HD",Bein Sports 3 HD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 3 HD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=08
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT HD",Bein Sports 4 HD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 4 HD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=09
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT HD",Bein Sports 5 HD
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 5 HD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=10
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT HD",Bein Sports 1 HD 1
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 1 HD 3
 https://pita-proxy.khaled26101992.workers.dev/?u=https%3A%2F%2Fsmall-mouse-6148.yusfhaval131.workers.dev%2Fchanles1%2Fplaylist.m3u8
 
 
