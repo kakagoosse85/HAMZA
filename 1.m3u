@@ -1173,7 +1173,10 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="OSN",OSN Yahala 
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
-
+#EXTINF:-1 tvg-logo="" group-title="OSN",OSN Family 
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="OSN",OSN Mezze 
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://img.otf-tv.com/img/balance_168857.jpg" group-title="ماجستيك",📡Majestic Action
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://blc2cr.linkip.org/live/90120_.m3u8?play=
