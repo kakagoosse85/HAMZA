@@ -962,23 +962,24 @@ https://bc4livecdn1001.shop/eurosport1/index.m3u8?md5=_P-diIb_6z7U4agj2YehWg&exp
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
 https://bc4livecdn1001.shop/eurosport2/index.m3u8?md5=VdHt7xiCi8-ET2g_47NJrg&expires=1797276196
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/canal_algerie.jpg" group-title="الجزائر",Canal Algérie - الجزائرية الثانية (TV2)
+
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",Canal Algérie - الجزائرية الثانية (TV2)
 http://185.9.2.18/chid_347/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie5.jpg" group-title="الجزائر",TV3 (Algeria) SD
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",TV3 (Algeria) SD
 http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie8.jpg" group-title="الجزائر",El Hayat TV SD
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",El Hayat TV SD
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie6.jpg" group-title="الجزائر",TV2 (Algeria) SD
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",TV2 (Algeria) SD
 http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie6.jpg" group-title="الجزائر",Kids TV SD 
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",Kids TV SD 
 http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alanistv.jpg" group-title="الجزائر",One TV (Algeria) SD
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",One TV (Algeria) SD
 http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/elwataniatv_dz.jpg" group-title="الجزائر",Bahia TV SD
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",Bahia TV SD
 http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/amouyazid.jpg" group-title="الجزائر",El Hayat TV SD
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",El Hayat TV SD
 http://edge01.cdn.omxx.net/live/ar/dz/xx/elhayat_tv_algerie/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/almagharibiatv.jpg" group-title="الجزائر",Echorouk News SD
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",Echorouk News SD
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 group-title="Kurdish TV",ZNAR KIDS
 http://api.353505.xyz:80/live/123/123/539.ts
