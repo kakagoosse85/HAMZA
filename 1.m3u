@@ -288,13 +288,14 @@ http://restreamott.xyz:80/live/restreamtreetv/Arenatomas11/1024202.m3u8
 #EXTINF:-1 tvg-id="NTV.Sports.mn" tvg-name="|AR| ALWAN SPORTS 6 HD" tvg-logo="" group-title="AR | ALWAN SPORT",|AR| ALWAN SPORTS 6 HD
 http://restreamott.xyz:80/live/restreamtreetv/Arenatomas11/1024203.m3u8
 
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="بين سبور سرفر 1 ", beIN News 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="بين سبور سرفر 1 ", beIn Sports 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="بين سبور سرفر 1 ", beIN 4K UHD 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_uhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="بين سبور سرفر 1 ", beIN 1 FR 
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="بين سبور سرفر 1 ", beIN 2 FR 
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="بين سبور سرفر 1 ", beIN 3 FR 
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fr_hd/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="بين سبور سرفر 1 ", TOD-TV 4K
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="بين سبور سرفر 1 ", TOD-TV  
