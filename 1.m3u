@@ -962,7 +962,24 @@ https://bc4livecdn1001.shop/eurosport1/index.m3u8?md5=_P-diIb_6z7U4agj2YehWg&exp
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
 https://bc4livecdn1001.shop/eurosport2/index.m3u8?md5=VdHt7xiCi8-ET2g_47NJrg&expires=1797276196
-
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/canal_algerie.jpg" group-title="الجزائر",Canal Algérie - الجزائرية الثانية (TV2)
+http://185.9.2.18/chid_347/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie5.jpg" group-title="الجزائر",TV3 (Algeria) SD
+http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie8.jpg" group-title="الجزائر",El Hayat TV SD
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie6.jpg" group-title="الجزائر",TV2 (Algeria) SD
+http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie6.jpg" group-title="الجزائر",Kids TV SD 
+http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alanistv.jpg" group-title="الجزائر",One TV (Algeria) SD
+http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/elwataniatv_dz.jpg" group-title="الجزائر",Bahia TV SD
+http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/amouyazid.jpg" group-title="الجزائر",El Hayat TV SD
+http://edge01.cdn.omxx.net/live/ar/dz/xx/elhayat_tv_algerie/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/almagharibiatv.jpg" group-title="الجزائر",Echorouk News SD
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 group-title="Kurdish TV",ZNAR KIDS
 http://api.353505.xyz:80/live/123/123/539.ts
 #EXTINF:-1 group-title="Kurdish TV",Rudaw Radio
@@ -1717,24 +1734,7 @@ https://helga.iptv2022.com/sh/trt_1/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="تركيا",TRT 1c (backup)
 https://trn03.tulix.tv/gt-trt1-tveu/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/canal_algerie.jpg" group-title="DZ",Canal Algérie - الجزائرية الثانية (TV2)
-http://185.9.2.18/chid_347/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie5.jpg" group-title="DZ",قناة القرآن الكريم الجزائرية (TV5)
-https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie8.jpg" group-title="DZ",قناة الذاكرة الجزائرية (TV8)
-https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_1080p/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie6.jpg" group-title="DZ",القناة السادسة الشبابية الجزائرية (TV6)
-http://185.9.2.18/chid_347/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/elheddaf.jpg" group-title="DZ",El Heddaf TV - قناة الهداف الرياضية
-https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alanistv.jpg" group-title="DZ",Alanis TV - قناة الأنيس الفضائية
-https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/elwataniatv_dz.jpg" group-title="DZ",El Watania TV - قناة الوطنية الجزائرية
-https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/amouyazid.jpg" group-title="DZ",Amou Yazid TV - قناة عمو يزيد للأطفال
-http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/almagharibiatv.jpg" group-title="DZ",CNA - القناة المغاربية الإخبارية
-https://live.creacast.com/cna/stream/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/almagharibiatv.jpg" group-title="DZ",النهار الجزائرية
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://185.9.2.18/chid_927/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/almagharibiatv.jpg" group-title="DZ",البلاد الجزائرية
@@ -1745,54 +1745,6 @@ http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_heddaf/index.m3u8
 http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_hayat_algerie/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/284403Sat.png" group-title="المانيا",3SAT
-https://www.livedetv.com/token.php?stream=3sat
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/26316ard1.png" group-title="المانيا",ARD 1
-https://www.livedetv.com/token.php?stream=ard
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/23287Arte.jpg" group-title="المانيا",ARTE
-https://www.livedetv.com/token.php?stream=artede
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/22799Comedy%20Central.jpg" group-title="المانيا",Comedy Central
-https://www.livedetv.com/token.php?stream=comedy
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/27503Disney%20Channel.png" group-title="المانيا",Disney Channel
-https://www.livedetv.com/token.php?stream=disney
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/23445Dmax.png" group-title="المانيا",DMAX
-https://www.livedetv.com/token.php?stream=dmax
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/24612Kabel%201.jpg" group-title="المانيا",KABEL 1
-https://www.livedetv.com/token.php?stream=kabel1
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/24612Kabel%201.jpg" group-title="المانيا",KABEL 1
-https://www.livedetv.com/token.php?stream=kabel1doku
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/27912ntv%20de.png" group-title="المانيا",N-TV
-https://www.livedetv.com/token.php?stream=ntv
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/25135Pro7.png" group-title="المانيا",PRO 7
-https://www.livedetv.com/token.php?stream=pro7
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/30337ProSieben%20Maxx.jpg" group-title="المانيا",ProSieben Maxx
-https://www.livedetv.com/token.php?stream=pro7maxx
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/28811RTL.jpg" group-title="المانيا",RTL
-https://www.livedetv.com/token.php?stream=rtl
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/20648RTL2.png" group-title="المانيا",RTL 2
-https://www.livedetv.com/token.php?stream=rtl2
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/24025RTL%20Nitro.jpg" group-title="المانيا",RTL NITRO
-https://www.livedetv.com/token.php?stream=rtlnitro
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/29405Sat%201.png" group-title="المانيا",SAT 1
-https://www.livedetv.com/token.php?stream=sat1
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/31082Sat1%20Gold.png" group-title="المانيا",Sat.1 Gold
-https://www.livedetv.com/token.php?stream=sat1gold
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/29385Sixx.png" group-title="المانيا",SIXX
-https://www.livedetv.com/token.php?stream=sixx
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/27751Super%20RTL.png" group-title="المانيا",Super RTL
-https://www.livedetv.com/token.php?stream=superrtl
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/31691tele%205%20logo.png" group-title="المانيا",TELE 5
-https://www.livedetv.com/token.php?stream=tele5
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/27047TLC.png" group-title="المانيا",TLC
-https://www.livedetv.com/token.php?stream=rtl2
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/23973VOX.png" group-title="المانيا",VOX
-https://www.livedetv.com/token.php?stream=vox
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/28351WELT.png" group-title="المانيا",Welt der Wunder
-https://www.livedetv.com/token.php?stream=welt
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/31455ZDFneo.png" group-title="المانيا",ZDF Neo
-https://www.livedetv.com/token.php?stream=zdfneo
-#EXTINF:-1 tvg-logo="https://www.livedetv.com/uploads/kanal/31455ZDFneo.png" group-title="المانيا",ZDF Neo
-https://www.livedetv.com/token.php?stream=zdfinfo
 #EXTINF:-1 tvg-logo="https://media0087.elcinema.com/tvguide/1371_1.png" group-title="MIX TV",📡MixBelAraby
 http://worldiptv.nl/portal.php?type=itv&action=create_link&cmd=ffmpeg%20http://localhost/ch/13241_&series=&forced_storage=0&disable_ad=0&download=0&force_ch_link_check=0&JsHttpRequest=1-xml
 #EXTINF:-1 tvg-logo="https://media0087.elcinema.com/tvguide/1371_1.png" group-title="MIX TV",📡MixBelAraby
