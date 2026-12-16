@@ -593,7 +593,7 @@ https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein5-720
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT 720p",Bein Sports 6 720p
 https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein6-720p.m3u8
 
-#EXTM3U
+
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/r58pzxkz.png" group-title="SPORT TR ", TRGoals Ana
 https://deathless.pantonum1.workers.dev/taraftarium.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/r58pzxkz.png" group-title="SPORT TR ", beIN Sports 1 (Zirve)
@@ -981,6 +981,13 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/dz/xx/elhayat_tv_algerie/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="الجزائر",Echorouk News SD
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",El Bilad
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",Echorouk 
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="الجزائر",En Nahar
+http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+
 #EXTINF:-1 group-title="Kurdish TV",ZNAR KIDS
 http://api.353505.xyz:80/live/123/123/539.ts
 #EXTINF:-1 group-title="Kurdish TV",Rudaw Radio
