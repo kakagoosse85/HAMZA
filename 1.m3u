@@ -288,6 +288,16 @@ http://restreamott.xyz:80/live/restreamtreetv/Arenatomas11/1024202.m3u8
 #EXTINF:-1 tvg-id="NTV.Sports.mn" tvg-name="|AR| ALWAN SPORTS 6 HD" tvg-logo="" group-title="AR | ALWAN SPORT",|AR| ALWAN SPORTS 6 HD
 http://restreamott.xyz:80/live/restreamtreetv/Arenatomas11/1024203.m3u8
 
+
+#EXTINF:-1 tvg-id="NTV.Sports.mn" tvg-name="" tvg-logo="" group-title="Alkass",Alkass 1 
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
+#EXTINF:-1 tvg-id="NTV.Sports.mn" tvg-name="" tvg-logo="" group-title="Alkass",Alkass SHOOF SD
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
+#EXTINF:-1 tvg-id="NTV.Sports.mn" tvg-name="" tvg-logo="" group-title="Alkass",Alkass SHOOF 2 SD
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+#EXTINF:-1 tvg-id="NTV.Sports.mn" tvg-name="" tvg-logo="" group-title="Alkass",Alkass SHOOF 3 
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="بين سبور سرفر 1 ", beIN News 
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="بين سبور سرفر 1 ", beIn Sports 
