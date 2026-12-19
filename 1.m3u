@@ -639,6 +639,8 @@ https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein5-720
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT 720p",Bein Sports 6 720p
 https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein6-720p.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/r58pzxkz.png" group-title="SPORT FR ", RMC Sport 1
+http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/r58pzxkz.png" group-title="SPORT TR ", TRGoals Ana
 https://deathless.pantonum1.workers.dev/taraftarium.m3u8
