@@ -362,8 +362,65 @@ https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein5-720
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="BEIN SPORT 720p",Bein Sports 6 720p
 https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein6-720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/r58pzxkz.png" group-title="SPORT FR ", RMC Sport 1
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/r58pzxkz.png" group-title="SPORT", RMC Sport 1
 http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport.nl@SD" tvg-name="Ziggo Sport" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",Ziggo Sport
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport2.nl@HD" tvg-name="Ziggo Sport 2" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="SPORT" x-tier="community" x-status="verified" x-quality="720p",Ziggo Sport 2
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport3.nl@HD" tvg-name="Ziggo Sport 3" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",Ziggo Sport 3
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport4.nl@HD" tvg-name="Ziggo Sport 4" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",Ziggo Sport 4
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport5.nl@HD" tvg-name="Ziggo Sport 5" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",Ziggo Sport 5
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport6.nl@HD" tvg-name="Ziggo Sport 6" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",Ziggo Sport 6
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
+#EXTINF:-1 tvg-id="SkySportMax.it@SD" tvg-name="Sky Sport Max" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/WS3JZ4F.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="720p",Sky Sport Max
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+#EXTINF:-1 tvg-id="SkySportMotoGP.it@SD" tvg-name="Sky Sport Moto GP" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",Sky Sport Moto GP
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
+#EXTINF:-1 tvg-id="SkySportTennis.it@SD" tvg-name="Sky Sport Tennis" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",Sky Sport Tennis
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8
+#EXTINF:-1 tvg-id="SkySportUno.it@SD" tvg-name="Sky Sport Uno" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",Sky Sport Uno
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
+#EXTINF:-1 tvg-id="TV4Hockey.se@SD" tvg-name="TV4 Hockey" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://i.imgur.com/GZ0rLfa.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="720p",TV4 Hockey
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
+#EXTINF:-1 tvg-id="TV4Motor.se@SD" tvg-name="TV4 Motor" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://i.imgur.com/IWEOuwZ.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="720p",TV4 Motor
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
+#EXTINF:-1 tvg-id="TV4SportLive1.se@SD" tvg-name="TV4 Sport Live 1" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://i.imgur.com/rveZPpn.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="720p",TV4 Sport Live 1
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
+#EXTINF:-1 tvg-id="TV4SportLive2.se@SD" tvg-name="TV4 Sport Live 2" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://i.imgur.com/a59DoEM.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",TV4 Sport Live 2
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
+#EXTINF:-1 tvg-id="TV4SportLive3.se@SD" tvg-name="TV4 Sport Live 3" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://i.imgur.com/zkPpXQB.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="720p",TV4 Sport Live 3
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
+#EXTINF:-1 tvg-id="TV4SportLive4.se@SD" tvg-name="TV4 Sport Live 4" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://i.imgur.com/KBHOg6D.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="720p",TV4 Sport Live 4
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
+#EXTINF:-1 tvg-id="TV4Sportkanalen.se@SD" tvg-name="TV4 Sportkanalen" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="720p",TV4 Sportkanalen
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
+#EXTINF:-1 tvg-id="TV4Tennis.se@SD" tvg-name="TV4 Tennis" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://i.imgur.com/ZW4rCG1.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",TV4 Tennis
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
+#EXTINF:-1 tvg-id="VSportGolf.se@SD" tvg-name="V Sport Golf" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://i.imgur.com/wCw8Pmz.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="sd",V Sport Golf
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
+#EXTINF:-1 tvg-id="VSportMotor.se@SD" tvg-name="V Sport Motor" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://i.imgur.com/zspl8AY.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",V Sport Motor
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+#EXTINF:-1 tvg-id="VSportVinter.se@SD" tvg-name="V Sport Vinter" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://i.imgur.com/1vtjktv.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",V Sport Vinter
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
+#EXTINF:-1 tvg-id="DAZN1.uk@Spain" tvg-name="DAZN 1 (Spain)" tvg-country="UK" tvg-language="English" tvg-logo="https://i.imgur.com/2Z2EmZF.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",DAZN 1 (Spain)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="DAZN3.uk@Spain" tvg-name="DAZN 3 (Spain)" tvg-country="UK" tvg-language="English" tvg-logo="https://i.imgur.com/2rXsq2m.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",DAZN 3 (Spain)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
+#EXTINF:-1 tvg-id="DAZNF1.uk@Spain" tvg-name="DAZN F1" tvg-country="UK" tvg-language="Spanish" tvg-logo="https://i.imgur.com/yFCr5XX.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",DAZN F1
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="SECNetwork.us@SD" tvg-name="SEC Network" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="720p",SEC Network
+http://edge02.cdn.omxx.net/live/en/us/unit/sec_network/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" tvg-name="Canal+ Foot" tvg-country="FR" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",Canal+ Foot
+http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTINF:-1 tvg-id="PremierSports1.ie@SD" tvg-name="Premier Sports 1" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/eOybZMU.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",Premier Sports 1
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+#EXTINF:-1 tvg-id="PremierSports2.ie@SD" tvg-name="Premier Sports 2" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/Fx1n84p.png" group-title="SPORT" x-tier="community" x-status="verified" x-quality="1080p",Premier Sports 2
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
+
 
 #EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-name="4Kids TV" tvg-country="DZ" tvg-language="Arabic;French;English" tvg-logo="https://i.imgur.com/507piHp.png" group-title="الجزائر" x-tier="community" x-status="verified" x-quality="1080p",4Kids TV
 http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
