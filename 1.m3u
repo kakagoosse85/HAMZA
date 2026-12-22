@@ -138,39 +138,6 @@ http://27.124.71.27/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",beIN Sports English 3
 http://27.124.71.27/beIN_Sports_3/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 1 HD 1
-https://aln-plasma4k-extraali4k.b-cdn.net/order/aln1_1080.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 1 HD  2
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=06
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 2 HD
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=07
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 3 HD
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=08
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 4 HD
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=09
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 5 HD
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=10
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 1 HD 3
-https://pita-proxy.khaled26101992.workers.dev/?u=https%3A%2F%2Fsmall-mouse-6148.yusfhaval131.workers.dev%2Fchanles1%2Fplaylist.m3u8
-
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS1.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/1.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS2.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/2.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS3.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/3.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS4.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/4.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS5.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/5.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS6.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/6.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS7.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/7.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS8.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/8.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS9.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/9.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 1 1080p
 https://amirtv-gate.odrive695.workers.dev/p/7b62e3a1d162154f.m3u8
@@ -462,6 +429,14 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_cinema/index.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
 #EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" tvg-country="FR" tvg-language="french" group-title="FR",EUROSPORT 2 fr
 http://edge02.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
+#EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://picserve.netplus.ch/channels/W9.png" tvg-country="FR" tvg-language="french" group-title="FR",W9 SD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
+#EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://picserve.netplus.ch/channels/W9.png" tvg-country="FR" tvg-language="french" group-title="FR",TV5 Monde SD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
+#EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://picserve.netplus.ch/channels/W9.png" tvg-country="FR" tvg-language="french" group-title="FR",TMC SD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
+#EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://picserve.netplus.ch/channels/W9.png" tvg-country="FR" tvg-language="french" group-title="FR",TCM Cinema SD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 
 
 #EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-name="4Kids TV" tvg-country="DZ" tvg-language="Arabic;French;English" tvg-logo="https://i.imgur.com/507piHp.png" group-title="الجزائر" x-tier="community" x-status="verified" x-quality="1080p",4Kids TV
