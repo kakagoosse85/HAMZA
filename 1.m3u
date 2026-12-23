@@ -422,6 +422,21 @@ http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
 http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
 
 
+#EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport1-nl.png" tvg-id="ziggo-sport1-nl",Sport
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
+
+#EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport2-nl.png" tvg-id="ziggo-sport2-nl",Sport 2
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
+
+#EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport3-nl.png" tvg-id="ziggo-sport3-nl",Sport 3
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+
+#EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport4-nl.png" tvg-id="ziggo-sport4-nl",Sport 4
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
+
+#EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport5-nl.png" tvg-id="ziggo-sport5-nl",Sport 5
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
+
 #EXTINF:-1 tvg-id="MCM_Top@SD" tvg-logo="https://admin.senderinfo.de/images/b3ficG.png" tvg-country="FR" tvg-language="french" group-title="FR",MCM TOP
 http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="RFMTV@SD" tvg-logo="https://admin.senderinfo.de/images/2Kn8KR.png" tvg-country="FR" tvg-language="french" group-title="FR",RFMTV
@@ -909,25 +924,6 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
 #EXTINF:-1 tvg-id="JeemTV.qa@SD" tvg-name="JeemTV" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/dvCrNQ8.png" group-title="Kids" x-tier="community" x-status="verified" x-quality="720p",JeemTV
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="sky-cinema",📡sky-cinema-comedy
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="sky-cinema",📡sky-cinema-drama
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="sky-cinema",📡sky-documentaries 
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="sky-cinema",📡sky-primafila-1
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="sky-cinema",📡sky-primafila-10 
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="sky-cinema",📡sky-primafila-16
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="sky-cinema",📡sky-primafila-2
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="sky-cinema",📡sky-primafila-4
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="sky-cinema",📡sky-primafila-5 
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://img.otf-tv.com/img/balance_168857.jpg" group-title="ماجستيك",📡Majestic Action
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://blc2cr.linkip.org/live/90120_.m3u8?play=
