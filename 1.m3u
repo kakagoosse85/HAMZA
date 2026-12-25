@@ -138,39 +138,30 @@ http://27.124.71.27/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 3",beIN Sports English 3
 http://27.124.71.27/beIN_Sports_3/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 1 HD 1
-https://aln-plasma4k-extraali4k.b-cdn.net/order/aln1_1080.m3u8
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 1 HD  2
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=06
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 2 HD
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=07
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 3 HD
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=08
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 4 HD
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=09
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 5 HD
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://super-livetv.super-stv.workers.dev/?id=10
-#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="بين سبور سرفر 4",Bein Sports 1 HD 3
-https://pita-proxy.khaled26101992.workers.dev/?u=https%3A%2F%2Fsmall-mouse-6148.yusfhaval131.workers.dev%2Fchanles1%2Fplaylist.m3u8
-
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS1.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/1.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS2.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/2.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS3.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/3.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS4.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/4.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS5.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/5.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS6.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/6.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS7.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/7.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS8.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/8.m3u8
-#EXTINF:-1 group-title="VIP خاص | BeIn KAIDN (بروكسي التطبيق)",BEINSPORTS9.4K
-https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://kaidnplus.ilovesoulpunk.workers.dev/c/9.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEIN_SPORTS_NEWS
+https://amirtv-gate.odrive695.workers.dev/p/3dbd0f9203d407d8.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEIN_SPORTS_GLOBAL
+https://amirtv-gate.odrive695.workers.dev/p/4832c1082c6e26d8.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEIN-SPORTS-1-FHD
+https://amirtv-gate.odrive695.workers.dev/p/53173a1748249f5b.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEINSPORTS1
+https://amirtv-gate.odrive695.workers.dev/p/81d2be4d10accc5a.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEINSPORTS2
+https://amirtv-gate.odrive695.workers.dev/p/fbeb48dcbb0914bc.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEINSPORTS3
+https://amirtv-gate.odrive695.workers.dev/p/cbbc41c5ba120aec.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEINSPORTS4
+https://amirtv-gate.odrive695.workers.dev/p/993721e2768d4a02.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEINSPORTS5
+https://amirtv-gate.odrive695.workers.dev/p/dc760b31155025d9.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEINSPORTS6
+https://amirtv-gate.odrive695.workers.dev/p/ab074bfcc0e782fc.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEINSPORTS7
+https://amirtv-gate.odrive695.workers.dev/p/14b2d702546ed565.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEINSPORTS8
+https://amirtv-gate.odrive695.workers.dev/p/debdf7e622413ba5.m3u8
+#EXTINF:-1 group-title="VIP خاص | BeIn ",BEINSPORTS9
+https://amirtv-gate.odrive695.workers.dev/p/5614ac1c4b44355f.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports S1",Alwan Sport 1 1080p
 https://amirtv-gate.odrive695.workers.dev/p/7b62e3a1d162154f.m3u8
