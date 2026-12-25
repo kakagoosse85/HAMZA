@@ -208,20 +208,6 @@ https://amirtv-gate.odrive695.workers.dev/p/3cbc44660b6d8607.m3u8
 https://amirtv-gate.odrive695.workers.dev/p/6dea498794948254.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_1.png" group-title="Alwan Sports",Alwan Sport 1 - ألوان الرياضية 1
-https://aln-plasma4k-extraali4k.b-cdn.net/order/aln1_1080.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_2.png" group-title="Alwan Sports",Alwan Sport 2 - ألوان الرياضية 2
-https://aln-plasma4k-extraali4k.b-cdn.net/order/aln2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_3.png" group-title="Alwan Sports",Alwan Sport 3 - ألوان الرياضية 3
-https://pita-proxy.khaled26101992.workers.dev/?u=https%3A%2F%2Fsmall-mouse-6148.yusfhaval131.workers.dev%2Fchanles2%2Fplaylist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_4.png" group-title="Alwan Sports",Alwan Sport 4 - ألوان الرياضية 4
-https://aln-plasma4k-extraali4k.b-cdn.net/order/aln4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_5.png" group-title="Alwan Sports",Alwan Sport 5 - ألوان الرياضية 5
-https://aln-plasma4k-extraali4k.b-cdn.net/order/aln5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_6.png" group-title="Alwan Sports",Alwan Sport 6 - ألوان الرياضية 6
-https://aln-plasma4k-extraali4k.b-cdn.net/order/aln6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/alwan_sport_7.png" group-title="Alwan Sports",Alwan Sport 7 - ألوان الرياضية 7
-https://aln-plasma4k-extraali4k.b-cdn.net/order/aln7_1080.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="AL-FAJER",Al Fajer 🇵🇸 1080p
 https://balance.footballii.ir/hls2/ozfest.m3u8
@@ -249,14 +235,6 @@ http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_5_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="http://163.172.73.81/mylogo20191019/beinhd/solo.png" group-title=" SOLO SPORT",SOLO SPORT 6 
 http://edge02.cdn.omxx.net/live/ar/xx/solo/solo_6_hd/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 1 (multi)
-https://super-livetv.stvlp.workers.dev/SUPERTV_1.m3u8
-#EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 2 (multi)
-https://super-livetv.stvlp.workers.dev/SUPERTV_2.m3u8
-#EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 3 (multi)
-https://super-livetv.stvlp.workers.dev/SUPERTV_3.m3u8
-#EXTINF:-1 tvg-logo="" group-title=" A SUPERTV",SUPER TV 4 (multi)
-https://super-livetv.stvlp.workers.dev/SUPERTV_4.m3u8
 
 #EXTINF:-1 tvg-logo="https://up6.cc/2025/04/174489786002881.png" group-title="beIN Sports SD",beIN Sports 1
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://beinsd.kianezidi0.workers.dev/beee2.m3u8
@@ -498,6 +476,31 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
 #EXTINF:-1 tvg-id="eurosport2.fr@SD" tvg-logo="https://picserve.netplus.ch/channels/W9.png" tvg-country="FR" tvg-language="french" group-title="FR",TCM Cinema SD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_CATORCE_HD
+https://amirtv-gate.odrive695.workers.dev/p/4b526b1a9e247acc.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_CINCO_HD
+https://amirtv-gate.odrive695.workers.dev/p/32537227d6c7739e.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_CUATRO_HD
+https://amirtv-gate.odrive695.workers.dev/p/64e709b52442d5dc.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_DIECIOCHO_HD
+https://amirtv-gate.odrive695.workers.dev/p/3258124c1617ddbf.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_DIECISIETE_HD
+https://amirtv-gate.odrive695.workers.dev/p/b9a9b6259153ddb3.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_DIECISÉIS_HD
+https://amirtv-gate.odrive695.workers.dev/p/c1d1770bfe023e82.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_DIEZ_HD
+https://amirtv-gate.odrive695.workers.dev/p/dc0219734af736f9.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_DOCE_HD
+https://amirtv-gate.odrive695.workers.dev/p/836c60208a14324d.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_DOS_HD
+https://amirtv-gate.odrive695.workers.dev/p/f08d405c337b8f23.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_NUEVE_HD
+https://amirtv-gate.odrive695.workers.dev/p/d622e0ce33ffc6c0.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_OCHO_HD
+https://amirtv-gate.odrive695.workers.dev/p/c88cd964444a7436.m3u8
+#EXTINF:-1 tvg-logo="https://safiafamily.com/uploads/family/Bein_sports/Bein_1.png" group-title="TOD",TOD_QUINCE_HD
+https://amirtv-gate.odrive695.workers.dev/p/398db805f6cf3e26.m3u8
 
 
 #EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-name="4Kids TV" tvg-country="DZ" tvg-language="Arabic;French;English" tvg-logo="https://i.imgur.com/507piHp.png" group-title="الجزائر" x-tier="community" x-status="verified" x-quality="1080p",4Kids TV
